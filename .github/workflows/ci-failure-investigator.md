@@ -4,7 +4,7 @@ on:
     workflows: ["CI"]
     types: [completed]
     branches:
-      - master
+      - master #main
       - demo
     conclusion: [failure]
 engine:
